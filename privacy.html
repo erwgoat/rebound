@@ -20,7 +20,7 @@
 <p>We built Daysmade so that your training, nutrition and health data stay on your iPhone unless you choose to help improve the app. There is no account to create, no advertising and no tracking across apps.</p>
 
 <h2>1. Data stored on your device</h2>
-<p>Your profile (goal, level, training days, age, sex, height, weight, preferences), your workouts, logged meals and weigh-ins are saved on your iPhone. We do not receive this data unless you turn on “Help improve Daysmade” (section 3).</p>
+<p>Your profile (goal, level, training days, age, sex, height, weight, preferences), your workouts, logged meals (and their photos) and weigh-ins are saved on your iPhone. We do not receive this data unless you turn on “Help improve Daysmade” (section 3). Meal photos you choose to analyse are sent for analysis only, as described in section 6.</p>
 
 <h2>2. Apple Health</h2>
 <p>Connecting Apple Health is optional. Every feature works without it: you can enter your data by hand.</p>
@@ -47,8 +47,16 @@
 <h2>5. Food search and barcodes</h2>
 <p>The built-in food database works offline. When you scan a barcode or search for a packaged product, the barcode or the search text is sent to <strong>Open Food Facts</strong> (a non-profit association based in France) to find the product. Nothing else about you is sent. See <a href="https://world.openfoodfacts.org/privacy">Open Food Facts’ privacy policy</a>.</p>
 
-<h2>6. Camera</h2>
-<p>The camera is used to scan food barcodes. Images are processed on your device and are not kept or sent anywhere.</p>
+<h2>6. Camera and meal photos</h2>
+<p><strong>Barcodes:</strong> the camera reads food barcodes on your device. The image is neither kept nor sent; only the barcode number goes to Open Food Facts (section 5).</p>
+<p><strong>Meal photos (subscribers, optional):</strong> when you ask Daysmade to analyse a photo of your meal, and only after you have accepted it in the app, the photo and any detail you type are sent to <strong>Claude</strong>, an AI made by <strong>Anthropic, PBC</strong> (United States), which returns the foods and estimated quantities.</p>
+<ul>
+<li>The photo goes through our server, hosted by <strong>Cloudflare, Inc.</strong>, which also receives your subscription’s transaction identifier and a technical App Check token to confirm the request comes from the app with an active subscription. Our server keeps neither the photo nor your text; it only counts requests to apply the daily limit.</li>
+<li>Anthropic processes the photo to answer the request and does not use it to train its models, under its commercial terms. See <a href="https://www.anthropic.com/legal/privacy">Anthropic’s privacy policy</a>.</li>
+<li>These transfers outside the European Union rely on the safeguards provided for by the GDPR (European Commission standard contractual clauses or the EU-U.S. Data Privacy Framework).</li>
+<li>The photo is kept on your iPhone only, as the picture of the meal in your log, until you delete the meal, reset your data or delete the app.</li>
+<li>Without this feature, you can still log meals by search, barcode or by hand.</li>
+</ul>
 
 <h2>7. Notifications</h2>
 <p>If you allow notifications, Daysmade schedules reminders on your device: session reminders, weigh-in reminders and, during a free trial, a reminder the day before you are charged. They are created on your iPhone, without any server.</p>
@@ -80,7 +88,7 @@
 <p>Nous avons conçu Daysmade pour que tes données d’entraînement, de nutrition et de santé restent sur ton iPhone, sauf si tu choisis d’aider à améliorer l’app. Pas de compte à créer, pas de publicité, pas de suivi entre apps.</p>
 
 <h2>1. Données stockées sur ton appareil</h2>
-<p>Ton profil (objectif, niveau, jours d’entraînement, âge, sexe, taille, poids, préférences), tes séances, tes repas et tes pesées sont enregistrés sur ton iPhone. Nous ne recevons pas ces données, sauf si tu actives « Aider à améliorer Daysmade » (section 3).</p>
+<p>Ton profil (objectif, niveau, jours d’entraînement, âge, sexe, taille, poids, préférences), tes séances, tes repas (et leurs photos) et tes pesées sont enregistrés sur ton iPhone. Nous ne recevons pas ces données, sauf si tu actives « Aider à améliorer Daysmade » (section 3). Les photos de repas que tu choisis d’analyser sont envoyées pour l’analyse uniquement, comme décrit en section 6.</p>
 
 <h2>2. Apple Santé</h2>
 <p>La connexion à Santé est facultative. Tout fonctionne sans : tu peux saisir tes données à la main.</p>
@@ -107,8 +115,16 @@
 <h2>5. Recherche d’aliments et codes-barres</h2>
 <p>La base d’aliments intégrée fonctionne hors ligne. Quand tu scannes un code-barres ou cherches un produit emballé, le code-barres ou le texte recherché est envoyé à <strong>Open Food Facts</strong> (association à but non lucratif basée en France) pour trouver le produit. Rien d’autre te concernant n’est envoyé. Voir la <a href="https://world.openfoodfacts.org/privacy">politique de confidentialité d’Open Food Facts</a>.</p>
 
-<h2>6. Appareil photo</h2>
-<p>L’appareil photo sert à scanner les codes-barres des aliments. Les images sont traitées sur ton appareil, ni conservées ni envoyées.</p>
+<h2>6. Appareil photo et photos de repas</h2>
+<p><strong>Codes-barres :</strong> l’appareil photo lit les codes-barres sur ton appareil. L’image n’est ni conservée ni envoyée ; seul le numéro du code-barres part chez Open Food Facts (section 5).</p>
+<p><strong>Photos de repas (abonnés, facultatif) :</strong> quand tu demandes à Daysmade d’analyser la photo de ton repas, et seulement après l’avoir accepté dans l’app, la photo et la précision que tu écris éventuellement sont envoyées à <strong>Claude</strong>, une IA d’<strong>Anthropic, PBC</strong> (États-Unis), qui renvoie les aliments et les quantités estimées.</p>
+<ul>
+<li>La photo passe par notre serveur, hébergé par <strong>Cloudflare, Inc.</strong>, qui reçoit aussi l’identifiant de transaction de ton abonnement et un jeton technique App Check, pour vérifier que la demande vient de l’app avec un abonnement actif. Notre serveur ne garde ni la photo ni ton texte ; il compte seulement les demandes pour appliquer la limite quotidienne.</li>
+<li>Anthropic traite la photo pour répondre à la demande et ne s’en sert pas pour entraîner ses modèles, selon ses conditions commerciales. Voir la <a href="https://www.anthropic.com/legal/privacy">politique de confidentialité d’Anthropic</a>.</li>
+<li>Ces transferts hors de l’Union européenne reposent sur les garanties prévues par le RGPD (clauses contractuelles types de la Commission européenne ou cadre de protection des données UE–États-Unis).</li>
+<li>La photo est conservée uniquement sur ton iPhone, comme image du repas dans ton journal, jusqu’à ce que tu supprimes le repas, réinitialises tes données ou supprimes l’app.</li>
+<li>Sans cette fonction, tu peux toujours saisir tes repas par recherche, code-barres ou à la main.</li>
+</ul>
 
 <h2>7. Notifications</h2>
 <p>Si tu autorises les notifications, Daysmade programme des rappels sur ton appareil : rappels de séance, rappels de pesée et, pendant un essai gratuit, un rappel la veille du prélèvement. Ils sont créés sur ton iPhone, sans serveur.</p>
